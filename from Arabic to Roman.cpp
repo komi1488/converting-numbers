@@ -16,7 +16,7 @@ string arabicToRoman(int num) {
 
     string result = "";
 
-    for (const auto & pair : romanMap) {
+    for (auto pair : romanMap) {
         while (num >= pair.first) {
             result += pair.second;
             num -= pair.first;
@@ -35,3 +35,4 @@ int main() {
 
   return 0;
 }
+
